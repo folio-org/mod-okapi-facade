@@ -46,7 +46,7 @@
     </okapi-facade.yaml-file>
 
     <!-- Test dependencies versions -->
-    <testcontainer.version>1.20.5</testcontainer.version>
+    <testcontainer.version>1.21.4</testcontainer.version>
     <instancio.version>5.4.0</instancio.version>
     <kryo.version>5.6.0</kryo.version>
 
